@@ -1,7 +1,7 @@
 apiVersion: monitoring.coreos.com/v1alpha1
 kind: AlertmanagerConfig
 metadata:
-  name: sayed-alert-manager
+  name: alert-manager
   namespace: monitoring
   labels:
     release: monitoring
@@ -30,4 +30,4 @@ spec:
         key: webhook
         name: alertmanager-secret-java-app
       channel: '#k8s-promethues-alert'
-      sendResolved: true
+      sendResolved: true 
